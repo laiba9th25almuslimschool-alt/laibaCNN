@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>خبر نیوز</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:wght@300;400;600&family=Barlow+Condensed:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SHARED HEADER -->
+<div class="ticker">
+  <div class="ticker-label">آج کی خبریں</div>
+  <div class="ticker-track">
+    <span>وزیراعظم نے قومی اقتصادی کونسل کا اجلاس طلب کر لیا</span>
+    <span>پاکستان اسٹاک ایکسچینج میں 500 پوائنٹس کا اضافہ</span>
+    <span>کرکٹ ٹیم نے شاندار فتح حاصل کی</span>
+    <span>لاہور میں موسلادھار بارش، نشیبی علاقے زیرآب</span>
+    <span>نئی تعلیمی پالیسی کا اعلان ہو گیا</span>
+    <span>سعودی عرب میں پاکستانی کارگو خدمات بحال</span>
+  </div>
+</div>
+
+<header>
+  <div class="hdr">
+    <div class="logo" onclick="goHome()"><em>خبر</em><span>نیوز</span></div>
+    <div class="hdr-mid">
+      <strong>پیر، ۱۶ مارچ ۲۰۲۶</strong>
+      پاکستان کا بھروسہ مند خبر رساں ادارہ
+    </div>
+    <button class="btn-sub">سبسکرائب کریں</button>
+  </div>
+</header>
+
+<nav>
+  <div class="nav-row">
+    <div class="nav-a on"  id="nav-home"     onclick="goHome()">ہوم</div>
+    <div class="nav-a"     id="nav-pakistan" onclick="goCat('pakistan')">پاکستان</div>
+    <div class="nav-a"     id="nav-world"    onclick="goCat('world')">دنیا</div>
+    <div class="nav-a"     id="nav-business" onclick="goCat('business')">کاروبار</div>
+    <div class="nav-a"     id="nav-sports"   onclick="goCat('sports')">کھیل</div>
+    <div class="nav-a"     id="nav-health"   onclick="goCat('health')">صحت</div>
+    <div class="nav-a"     id="nav-tech"     onclick="goCat('tech')">ٹیکنالوجی</div>
+    <div class="nav-a"     id="nav-opinion"  onclick="goCat('opinion')">رائے</div>
+  </div>
+</nav>
+
+<!-- ═══════════ PAGE: HOME ═══════════ -->
+<div id="page-home" class="page active">
+
+  <div class="breaking" onclick="readArticle(0)">
+    <div class="brk-badge">⚡ بریکنگ</div>
+    <div class="brk-text"><b>سیکیورٹی کونسل:</b> پاک-بھارت کشیدگی پر ہنگامی اجلاس آج شام طلب، مذاکرات کی اپیل</div>
+  </div>
+
+  <div class="wrap">
+
+    <div class="hero-grid">
+      <div class="hero-main fu" onclick="readArticle(0)">
+        <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=900&q=80" alt="">
+        <div class="hero-ov">
+          <div class="ctag">بین الاقوامی</div>
+          <div class="hero-ttl">اقوام متحدہ میں پاکستان کا مؤقف: خطے میں امن کے لیے فوری مذاکرات ناگزیر ہیں</div>
+          <div class="hero-exc">وزیرِ خارجہ نے سلامتی کونسل میں پرزور خطاب کرتے ہوئے کہا کہ جنوبی ایشیا میں استحکام کے لیے تمام ممالک کو مل کر کام کرنا ہوگا۔</div>
+          <div class="hero-meta">از: <b>احمد رضا خان</b> &nbsp;|&nbsp; 2 گھنٹے قبل &nbsp;|&nbsp; 🕐 5 منٹ</div>
+        </div>
+      </div>
+      <div class="hero-side fu" onclick="readArticle(1)">
+        <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=400&q=80" alt="">
+        <div class="ctag">کاروبار</div>
+        <div class="side-ttl">روپے کی قدر میں اضافہ: ڈالر کے مقابلے میں 2 روپے کا فرق آیا</div>
+        <div class="side-meta">3 گھنٹے قبل</div>
+      </div>
+      <div class="hero-side fu" onclick="readArticle(2)">
+        <img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?w=400&q=80" alt="">
+        <div class="ctag">کھیل</div>
+        <div class="side-ttl">پاکستان نے سیریز جیت لی: بابر اعظم کی سنچری نے میچ پلٹ دیا</div>
+        <div class="side-meta">5 گھنٹے قبل</div>
+      </div>
+    </div>
+
+    <div class="sec-hdr"><div class="sec-accent"></div><h2>خبروں کی اقسام</h2><div class="sec-line"></div></div>
+    <div class="cat-strip">
+      <div class="cat-card" onclick="goCat('pakistan')"><span class="cat-icon">🇵🇰</span><div class="cat-nm">پاکستان</div><div class="cat-cnt">۲۴۷ خبریں</div></div>
+      <div class="cat-card" onclick="goCat('world')"><span class="cat-icon">🌍</span><div class="cat-nm">دنیا</div><div class="cat-cnt">۱۸۳ خبریں</div></div>
+      <div class="cat-card" onclick="goCat('business')"><span class="cat-icon">📈</span><div class="cat-nm">کاروبار</div><div class="cat-cnt">۱۵۶ خبریں</div></div>
+      <div class="cat-card" onclick="goCat('sports')"><span class="cat-icon">🏏</span><div class="cat-nm">کھیل</div><div class="cat-cnt">۲۱۰ خبریں</div></div>
+      <div class="cat-card" onclick="goCat('tech')"><span class="cat-icon">💻</span><div class="cat-nm">ٹیکنالوجی</div><div class="cat-cnt">۹۸ خبریں</div></div>
+      <div class="cat-card" onclick="goCat('health')"><span class="cat-icon">🏥</span><div class="cat-nm">صحت</div><div class="cat-cnt">۱۱۲ خبریں</div></div>
+    </div>
+
+    <div class="sec-hdr"><div class="sec-accent"></div><h2>تازہ ترین</h2><div class="sec-line"></div><span class="sec-more" onclick="goCat('pakistan')">مزید دیکھیں</span></div>
+    <div class="news-grid">
+      <div class="ncard fu" onclick="readArticle(3)">
+        <img src="https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=400&q=80" alt="">
+        <div class="ctag">صحت</div>
+        <div class="ncard-ttl">نئی ویکسین تیار: پولیو کے خاتمے کی طرف بڑا قدم</div>
+        <div class="ncard-exc">محققین نے نئی ویکسین تیار کی جو بچوں کو پولیو سے ۹۹ فیصد تحفظ دیتی ہے۔</div>
+        <div class="ncard-meta"><span>صدف علی</span><span>1 گھنٹہ قبل</span></div>
+      </div>
+      <div class="ncard fu" onclick="readArticle(4)">
+        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&q=80" alt="">
+        <div class="ctag">ٹیکنالوجی</div>
+        <div class="ncard-ttl">مصنوعی ذہانت: پاکستانی اسٹارٹ اپس میں سرمایہ کاری بڑھ گئی</div>
+        <div class="ncard-exc">گزشتہ سہ ماہی میں ٹیکنالوجی سیکٹر میں غیرملکی سرمایہ کاری دوگنی ہو گئی ہے۔</div>
+        <div class="ncard-meta"><span>فہد میر</span><span>2 گھنٹے قبل</span></div>
+      </div>
+      <div class="ncard fu" onclick="readArticle(5)">
+        <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=400&q=80" alt="">
+        <div class="ctag">پاکستان</div>
+        <div class="ncard-ttl">لاہور میں نئی میٹرو لائن کا افتتاح، شہریوں کو راحت ملے گی</div>
+        <div class="ncard-exc">وزیراعلیٰ پنجاب نے گرین لائن توسیع کا افتتاح کیا۔</div>
+        <div class="ncard-meta"><span>نادیہ احمد</span><span>4 گھنٹے قبل</span></div>
+      </div>
+      <div class="ncard fu" onclick="readArticle(6)">
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&q=80" alt="">
+        <div class="ctag">کاروبار</div>
+        <div class="ncard-ttl">آئی ایم ایف قرض کی اگلی قسط جاری: معیشت کو سہارا</div>
+        <div class="ncard-exc">بین الاقوامی مالیاتی فنڈ نے پاکستان کو ۱.۱ ارب ڈالر کی قسط جاری کر دی۔</div>
+        <div class="ncard-meta"><span>عمر سلیم</span><span>6 گھنٹے قبل</span></div>
+      </div>
+    </div>
+
+    <div class="sec-hdr"><div class="sec-accent"></div><h2>خصوصی رپورٹیں</h2><div class="sec-line"></div><span class="sec-more">مزید دیکھیں</span></div>
+    <div class="feat-strip">
+      <div class="feat-main" onclick="readArticle(7)">
+        <img src="https://images.unsplash.com/photo-1591696205602-2f950c417cb9?w=800&q=80" alt="">
+        <div class="feat-ov">
+          <div class="ctag">ماحولیات</div>
+          <div class="feat-ttl">موسمیاتی تبدیلی: سیلاب زدہ علاقوں میں بحالی کا سفر</div>
+          <div class="hero-meta" style="margin-top:9px;">رحیم حسین &nbsp;|&nbsp; آج &nbsp;|&nbsp; 🕐 6 منٹ</div>
+        </div>
+      </div>
+      <div class="list-col">
+        <div class="litem" onclick="readArticle(8)">
+          <img src="https://images.unsplash.com/photo-1550399105-c4db5fb85c18?w=200&q=80" alt="">
+          <div><div class="ctag" style="font-size:10px;padding:3px 8px;">تعلیم</div><div class="litem-ttl">اردو میڈیم اسکولوں میں جدید نصاب نافذ ہوگا</div><div class="ncard-meta" style="margin-top:5px;"><span>7 گھنٹے قبل</span></div></div>
+        </div>
+        <div class="litem" onclick="readArticle(9)">
+          <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=200&q=80" alt="">
+          <div><div class="ctag" style="font-size:10px;padding:3px 8px;">صحت</div><div class="litem-ttl">کراچی میں ڈینگی مچھر: محکمہ صحت الرٹ</div><div class="ncard-meta" style="margin-top:5px;"><span>8 گھنٹے قبل</span></div></div>
+        </div>
+        <div class="litem" onclick="readArticle(10)">
+          <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?w=200&q=80" alt="">
+          <div><div class="ctag" style="font-size:10px;padding:3px 8px;">ثقافت</div><div class="litem-ttl">لاہور ادبی میلہ: دنیا بھر سے مصنفین شریک</div><div class="ncard-meta" style="margin-top:5px;"><span>10 گھنٹے قبل</span></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sec-hdr"><div class="sec-accent"></div><h2>رائے</h2><div class="sec-line"></div><span class="sec-more" onclick="goCat('opinion')">مزید دیکھیں</span></div>
+    <div class="op-grid">
+      <div class="opcard" onclick="readArticle(11)">
+        <div class="op-tag">تجزیہ</div>
+        <div class="op-auth"><div class="op-av">👨‍💼</div><div><div class="op-nm">ڈاکٹر ارشد محمود</div><div class="op-rl">سیاسی تجزیہ کار</div></div></div>
+        <div class="op-ttl">پاکستانی سیاست کا نیا موڑ: اتحادی حکومت کے مستقبل کا تجزیہ</div>
+      </div>
+      <div class="opcard" onclick="readArticle(12)">
+        <div class="op-tag">اقتصادیات</div>
+        <div class="op-auth"><div class="op-av">👩‍💼</div><div><div class="op-nm">ماریہ طارق</div><div class="op-rl">ماہر معاشیات</div></div></div>
+        <div class="op-ttl">مہنگائی کا طوفان: عام آدمی کی زندگی پر اثرات اور ممکنہ حل</div>
+      </div>
+      <div class="opcard" onclick="readArticle(13)">
+        <div class="op-tag">سماج</div>
+        <div class="op-auth"><div class="op-av">✍️</div><div><div class="op-nm">سلمیٰ رشید</div><div class="op-rl">سماجی مصلح</div></div></div>
+        <div class="op-ttl">نوجوان نسل اور ڈیجیٹل انقلاب: امید یا خطرہ؟</div>
+      </div>
+    </div>
+
+  </div>
+</div><!-- /page-home -->
+
+<!-- ═══════════ PAGE: ARTICLE ═══════════ -->
+<div id="page-article" class="page">
+  <div class="art-wrap">
+    <div class="breadcrumb">
+      <span class="bc-link" onclick="goHome()">🏠 ہوم</span>
+      <span class="bc-sep">›</span>
+      <span class="bc-link" id="bc-cat" onclick="bcBack()">—</span>
+      <span class="bc-sep">›</span>
+      <span id="bc-ttl" style="color:#444;font-size:12px;">—</span>
+    </div>
+    <div class="art-layout">
+      <div>
+        <div class="art-cat" id="a-cat"></div>
+        <h1 class="art-headline" id="a-ttl"></h1>
+        <div class="art-deck" id="a-deck"></div>
+        <div class="art-meta">
+          <div class="art-auth">
+            <div class="auth-av">👤</div>
+            <div><div class="auth-nm" id="a-auth"></div><div class="auth-sub">خصوصی نامہ نگار</div></div>
+          </div>
+          <div class="art-date" id="a-date"></div>
+          <div class="share-row">
+            <button class="sh sh-fb">Facebook</button>
+            <button class="sh sh-tw">Twitter</button>
+            <button class="sh sh-wa">WhatsApp</button>
+          </div>
+        </div>
+        <img class="art-img" id="a-img" src="" alt="">
+        <div class="art-cap" id="a-cap"></div>
+        <div class="art-body" id="a-body"></div>
+        <div class="art-tags">
+          <span class="tag">پاکستان</span>
+          <span class="tag" id="a-tag2"></span>
+          <span class="tag">تازہ خبر</span>
+          <span class="tag">تجزیہ</span>
+        </div>
+      </div>
+      <div>
+        <div class="sb-widget">
+          <div class="sb-ttl">متعلقہ خبریں</div>
+          <div class="sb-item" onclick="readArticle(1)"><img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=200&q=80" alt=""><div><div class="sb-ttl2">روپے کی قدر میں اضافہ</div><div class="sb-meta">3 گھنٹے قبل</div></div></div>
+          <div class="sb-item" onclick="readArticle(3)"><img src="https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=200&q=80" alt=""><div><div class="sb-ttl2">نئی پولیو ویکسین</div><div class="sb-meta">1 گھنٹہ قبل</div></div></div>
+          <div class="sb-item" onclick="readArticle(5)"><img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=200&q=80" alt=""><div><div class="sb-ttl2">لاہور میٹرو افتتاح</div><div class="sb-meta">4 گھنٹے قبل</div></div></div>
+        </div>
+        <div class="sb-widget">
+          <div class="sb-ttl">سب سے زیادہ پڑھی گئیں</div>
+          <div class="sb-item" onclick="readArticle(2)"><img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?w=200&q=80" alt=""><div><div class="sb-ttl2">بابر اعظم کی سنچری</div><div class="sb-meta">🔥 ٹرینڈنگ</div></div></div>
+          <div class="sb-item" onclick="readArticle(6)"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=200&q=80" alt=""><div><div class="sb-ttl2">آئی ایم ایف قسط جاری</div><div class="sb-meta">🔥 ٹرینڈنگ</div></div></div>
+        </div>
+        <div class="ad-box">اشتہار<br>300×250</div>
+      </div>
+    </div>
+  </div>
+</div><!-- /page-article -->
+
+<!-- ═══════════ PAGE: CATEGORY ═══════════ -->
+<div id="page-cat" class="page">
+  <div class="wrap">
+    <div class="cp-hdr">
+      <span class="cp-icon" id="cp-icon">🇵🇰</span>
+      <div><div class="cp-name" id="cp-name">پاکستان</div><div class="cp-cnt" id="cp-cnt"></div></div>
+    </div>
+    <div class="cat-news-grid" id="cp-grid"></div>
+  </div>
+</div><!-- /page-cat -->
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-top">
+    <div>
+      <div class="ft-logo" onclick="goHome()"><em>خبر</em><span>نیوز</span></div>
+      <div class="ft-desc">خبر نیوز پاکستان کا معتبر اور آزاد ذرائع ابلاغ ہے جو ملک و بیرون ملک سے تازہ ترین خبریں فراہم کرتا ہے۔</div>
+    </div>
+    <div><div class="ft-col-ttl">خبریں</div><ul class="ft-links"><li><a onclick="goCat('pakistan')">پاکستان</a></li><li><a onclick="goCat('world')">دنیا</a></li><li><a onclick="goCat('business')">کاروبار</a></li><li><a onclick="goCat('sports')">کھیل</a></li></ul></div>
+    <div><div class="ft-col-ttl">ادارہ</div><ul class="ft-links"><li><a>ہمارے بارے میں</a></li><li><a>رابطہ کریں</a></li><li><a>اشتہار دیں</a></li><li><a>رازداری</a></li></ul></div>
+    <div><div class="ft-col-ttl">فالو کریں</div><ul class="ft-links"><li><a>📘 Facebook</a></li><li><a>🐦 Twitter/X</a></li><li><a>📸 Instagram</a></li><li><a>▶️ YouTube</a></li></ul></div>
+  </div>
+  <div class="ft-bot">© ۲۰۲۶ خبر نیوز — جملہ حقوق محفوظ ہیں 🇵🇰</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
